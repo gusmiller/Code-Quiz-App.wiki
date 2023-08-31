@@ -2,6 +2,10 @@
 
 It is fun to measure our knowledge from time to time. Hmmm, but what if I fail the test! No, worries we won't tell anyone that you are such a failure. The test is simple; just answer the questions and follow the flow.
 
+The following is the portal of the Quiz Application
+<img src="/Documents/images/CQC-001.png" height="450">
+
+
 There are 5 questions.
 
 1. The internet has been around for more time that you think. Search engines are a very important feature of any browser.
