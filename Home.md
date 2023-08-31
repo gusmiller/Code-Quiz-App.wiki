@@ -6,4 +6,4 @@ The following is the portal of the Quiz Application
 ![Front page of the Applications welcome message and Start button](https://gusmiller.github.io/Code-Quiz-App/documents/images/CQC-001.png)
 
 The application can be found [Code Quiz](https://gusmiller.github.io/Code-Quiz-App/)
-<a href="https://gusmiller.github.io/Code-Quiz-App/"></a>
+<a href="https://gusmiller.github.io/Code-Quiz-App/">Code Quiz</a>
