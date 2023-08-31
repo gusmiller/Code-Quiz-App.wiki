@@ -3,7 +3,7 @@
 It is fun to measure our knowledge from time to time. Hmmm, but what if I fail the test! No, worries we won't tell anyone that you are such a failure. The test is simple; just answer the questions and follow the flow.
 
 The following is the portal of the Quiz Application
-<img src="/Documents/images/CQC-001.png" height="450">
+![Front page of the Applications welcome message and Start button](https://gusmiller.github.io/Code-Quiz-App/documents/images/CQC-001.png)
 
 
 There are 5 questions.
